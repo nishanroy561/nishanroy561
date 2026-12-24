@@ -11,7 +11,7 @@
 <h3 align="center">Just an Engineer</h3>
 
 <p align="center">
-  <a href="https://nishanroy.dev"><img src="https://img.shields.io/badge/Portfolio-nishanroy.me-a371f7?style=flat-square&logo=firefox&logoColor=white" /></a>
+  <a href="https://nishanroy.dev"><img src="https://img.shields.io/badge/Portfolio-nishanroy.dev-a371f7?style=flat-square&logo=firefox&logoColor=white" /></a>
   <a href="https://linkedin.com/in/nishanroy"><img src="https://img.shields.io/badge/LinkedIn-nishanroy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:nishanroy561@gmail.com"><img src="https://img.shields.io/badge/Email-nishanroy561-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
