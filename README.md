@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./profile/brand/banner.svg" alt="Nishan Roy: AI systems, distributed backends, RAG & evals, open source" width="100%"/>
-
 # 👋 Hey, I'm **Nishan Roy**
 
 **AI Engineer · Full-Stack Developer · Backend & Distributed Systems · Open-Source Builder**
