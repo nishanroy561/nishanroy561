@@ -28,67 +28,75 @@ def write_banner_svg() -> None:
     out = ROOT / "profile" / "brand" / "banner.svg"
     out.parent.mkdir(parents=True, exist_ok=True)
 
-    w, h = 900, 200
-    pills = [
-        ("AI & Agents", C["cyan"]),
-        ("RAG & Evals", C["green"]),
-        ("Backends", C["yellow"]),
-        ("Full-Stack", C["blue"]),
-    ]
-    pill_elems = []
-    px = 60
-    for label, dot_color in pills:
-        pw = int(len(label) * 6.5 + 28)
-        pill_elems.append(
-            f'  <rect x="{px}" y="142" width="{pw}" height="24" rx="5" '
-            f'fill="{C["surface"]}" stroke="{C["border"]}"/>\n'
-            f'  <circle cx="{px + 12}" cy="154" r="3" fill="{dot_color}"/>\n'
-            f'  <text x="{px + 21}" y="157.5" font-family="{MONO}" '
-            f'font-size="10.5" fill="{C["subtle"]}">{html.escape(label)}</text>'
-        )
-        px += pw + 10
-    pills_block = "\n".join(pill_elems)
+    w, h = 1280, 320
+    accent = C["cyan"]
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+    bracket = (
+        '<path d="M0 0H96L84 12H28V68L12 84H0Z" fill="url(#gr)"/>\n'
+        '    <path d="M0 0H96L84 12H28V68L12 84H0Z" fill="none" '
+        'stroke="#8A8A8A" stroke-opacity=".55" stroke-width="1"/>\n'
+        f'    <rect x="38" y="20" width="34" height="4" rx="2" fill="{accent}"/>'
+    )
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Nishan Roy: AI systems, distributed backends, RAG &amp; evals, open source.">
   <defs>
-    <clipPath id="banner-clip">
-      <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10"/>
-    </clipPath>
-    <linearGradient id="top-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{C["cyan"]}"/>
-      <stop offset="100%" stop-color="{C["green"]}"/>
+    <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1E1E"/>
+      <stop offset=".5" stop-color="#606060"/>
+      <stop offset="1" stop-color="#3A3A3A"/>
     </linearGradient>
-    <linearGradient id="side-bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="{C["cyan"]}"/>
-      <stop offset="100%" stop-color="{C["green"]}"/>
-    </linearGradient>
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="{C["border"]}" fill-opacity="0.65"/>
+    <pattern id="cb" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0F0F0F"/>
+      <rect width="3" height="6" fill="#202020" fill-opacity=".55"/>
     </pattern>
+    <radialGradient id="vg" cx=".72" cy=".5" r=".75">
+      <stop offset="0" stop-color="#202020" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".55"/>
+    </radialGradient>
+    <filter id="gl" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
   </defs>
 
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="{C["bg"]}" stroke="{C["border"]}"/>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="url(#dot-grid)" clip-path="url(#banner-clip)"/>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="3" fill="url(#top-accent)" clip-path="url(#banner-clip)"/>
+  <rect width="{w}" height="{h}" fill="#0F0F0F"/>
+  <rect width="{w}" height="{h}" fill="url(#cb)"/>
+  <rect width="{w}" height="{h}" fill="url(#vg)"/>
 
-  <rect x="36" y="42" width="6" height="118" rx="3" fill="url(#side-bar)"/>
+  <ellipse cx="1075" cy="160" rx="185" ry="115" fill="{accent}" fill-opacity=".10" filter="url(#gl)"/>
 
-  <text x="60" y="58" font-family="{MONO}" font-size="11.5" font-weight="700" fill="{C["cyan"]}" letter-spacing="1.6">NISHANROY561 // KOLKATA, IN</text>
-  <text x="60" y="102" font-family="{SANS}" font-size="38" font-weight="800" fill="{C["text"]}">Nishan Roy</text>
-  <text x="60" y="128" font-family="{SANS}" font-size="14" fill="{C["muted"]}">AI Systems · Distributed Backends · Deterministic Evals · Open Source</text>
-{pills_block}
+  <rect x="36" y="76" width="8" height="176" fill="{accent}"/>
 
-  <rect x="676" y="42" width="188" height="118" rx="8" fill="{C["surface"]}" stroke="{C["border"]}"/>
-  <circle cx="692" cy="55" r="4" fill="{C["salmon"]}"/>
-  <circle cx="705" cy="55" r="4" fill="{C["yellow"]}"/>
-  <circle cx="718" cy="55" r="4" fill="{C["green"]}"/>
-  <text x="734" y="58.5" font-family="{MONO}" font-size="10" fill="{C["muted"]}">profile.sh</text>
-  <line x1="676" y1="68" x2="864" y2="68" stroke="{C["border"]}" stroke-width="1"/>
+  <text x="72" y="102" font-family="{MONO}" font-size="16" font-weight="700" letter-spacing="2.2" fill="{accent}">AI SYSTEMS  /  BACKENDS  /  RAG &amp; EVALS  /  OPEN SOURCE</text>
+  <text x="72" y="182" font-family="{SANS}" font-size="74" font-weight="900" letter-spacing="4" fill="#FFFFFF">NISHAN ROY</text>
 
-  <text x="690" y="88" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">role:<tspan x="742" fill="{C["text"]}">AI Engineer</tspan></text>
-  <text x="690" y="107" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">focus:<tspan x="742" fill="{C["green"]}">Agents &amp; RAG</tspan></text>
-  <text x="690" y="126" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">evals:<tspan x="742" fill="{C["yellow"]}">deterministic</tspan></text>
-  <text x="690" y="145" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">status:<tspan x="742" fill="{C["blue"]}">shipping</tspan></text>
+  <rect x="72" y="206" width="380" height="4" fill="{accent}"/>
+  <rect x="462" y="206" width="24" height="4" fill="{accent}"/>
+  <rect x="496" y="206" width="10" height="4" fill="{accent}"/>
+
+  <text x="72" y="248" font-family="{SANS}" font-size="21" font-weight="500" fill="#E6EDF3">Building AI systems, distributed backends, and tools that ship.</text>
+
+  <polygon points="999,60 1151,60 1175,84 1175,236 1151,260 999,260 975,236 975,84" fill="#141414" stroke="{accent}" stroke-width="2"/>
+  <polygon points="1005,70 1145,70 1165,90 1165,230 1145,250 1005,250 985,230 985,90" fill="none" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="1075" y="176" text-anchor="middle" font-family="{SANS}" font-size="78" font-weight="900" letter-spacing="4" fill="#FFFFFF">N<tspan fill="{accent}">R</tspan></text>
+  <text x="1075" y="226" text-anchor="middle" font-family="{MONO}" font-size="13" font-weight="700" letter-spacing="4" fill="#8A8A8A">561</text>
+
+  <rect x="150" y="14" width="980" height="2" fill="{accent}"/>
+  <rect x="300" y="20" width="680" height="2" fill="{accent}" fill-opacity=".7"/>
+  <rect x="150" y="304" width="980" height="2" fill="{accent}"/>
+  <rect x="300" y="298" width="680" height="2" fill="{accent}" fill-opacity=".7"/>
+
+  <g transform="translate(10 10) scale(1 1)">
+    {bracket}
+  </g>
+  <g transform="translate(1270 10) scale(-1 1)">
+    {bracket}
+  </g>
+  <g transform="translate(10 310) scale(1 -1)">
+    {bracket}
+  </g>
+  <g transform="translate(1270 310) scale(-1 -1)">
+    {bracket}
+  </g>
 </svg>
 '''
     out.write_text(svg, encoding="utf-8")
@@ -100,13 +108,7 @@ def write_bar_svg() -> None:
     svg = (
         '<svg xmlns="http://www.w3.org/2000/svg" width="6" height="22" '
         'viewBox="0 0 6 22">\n'
-        '  <defs>\n'
-        '    <linearGradient id="bar-grad" x1="0" y1="0" x2="0" y2="1">\n'
-        f'      <stop offset="0%" stop-color="{C["cyan"]}"/>\n'
-        f'      <stop offset="100%" stop-color="{C["green"]}"/>\n'
-        '    </linearGradient>\n'
-        '  </defs>\n'
-        '  <rect width="6" height="22" rx="3" fill="url(#bar-grad)"/>\n'
+        f'  <rect width="6" height="22" rx="1" fill="{C["cyan"]}"/>\n'
         '</svg>\n'
     )
     out.write_text(svg, encoding="utf-8")
