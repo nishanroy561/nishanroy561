@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#56b6c2"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="719" height="259" rx="8" fill="#0d1117" stroke="#21262d"/>
+
+  <text x="22" y="28" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="11" font-weight="700" fill="#56b6c2" letter-spacing="0.8">NOTIZZ AI — REAL-TIME NEWS &amp; FACT-CHECK PIPELINE</text>
+  <line x1="22" y1="38" x2="698" y2="38" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Column 1: Sources -->
+  <rect x="22" y="102" width="118" height="76" rx="6" fill="#161b22" stroke="#21262d"/>
+  <text x="81" y="128" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#e6edf3">News Sources</text>
+  <text x="81" y="146" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#8b949e">RSS Feeds &amp;</text>
+  <text x="81" y="161" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#8b949e">Live Scrapers</text>
+
+  <line x1="140" y1="140" x2="168" y2="140" stroke="#56b6c2" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Column 2: FastAPI ML Pipeline -->
+  <rect x="172" y="52" width="198" height="186" rx="6" fill="#161b22" stroke="#21262d"/>
+  <text x="271" y="72" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" fill="#98c379">FastAPI NLP Pipeline</text>
+
+  <rect x="184" y="84" width="174" height="42" rx="5" fill="#0d1117" stroke="#21262d"/>
+  <text x="271" y="102" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e6edf3">MinHash + LSH</text>
+  <text x="271" y="117" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Near-Duplicate Clustering</text>
+
+  <rect x="184" y="134" width="174" height="42" rx="5" fill="#0d1117" stroke="#21262d"/>
+  <text x="271" y="152" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e6edf3">DistilBERT (Fine-Tuned)</text>
+  <text x="271" y="167" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Sentiment &amp; Media Bias</text>
+
+  <rect x="184" y="184" width="174" height="42" rx="5" fill="#0d1117" stroke="#21262d"/>
+  <text x="271" y="202" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e6edf3">TextRank + HNSW</text>
+  <text x="271" y="217" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Summary &amp; Fact-Checking</text>
+
+  <line x1="370" y1="140" x2="398" y2="140" stroke="#56b6c2" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Column 3: Express API & Storage -->
+  <rect x="402" y="72" width="136" height="146" rx="6" fill="#161b22" stroke="#21262d"/>
+  <text x="470" y="92" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" fill="#e5c07b">Core Backend</text>
+
+  <rect x="412" y="104" width="116" height="46" rx="5" fill="#0d1117" stroke="#21262d"/>
+  <text x="470" y="124" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e6edf3">Express API</text>
+  <text x="470" y="139" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Auth &amp; Feed Sync</text>
+
+  <rect x="412" y="160" width="116" height="46" rx="5" fill="#0d1117" stroke="#21262d"/>
+  <text x="470" y="180" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e6edf3">Data Layer</text>
+  <text x="470" y="195" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">DB &amp; Vector Index</text>
+
+  <!-- Split arrows to Clients -->
+  <path d="M 538 127 L 554 127 L 554 106 L 566 106" fill="none" stroke="#56b6c2" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 538 153 L 554 153 L 554 176 L 566 176" fill="none" stroke="#56b6c2" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Column 4: Clients -->
+  <rect x="570" y="78" width="128" height="56" rx="6" fill="#161b22" stroke="#21262d"/>
+  <text x="634" y="102" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#e6edf3">Web Platform</text>
+  <text x="634" y="119" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="9.5" fill="#61afef">notizzai.ddfrl.com</text>
+
+  <rect x="570" y="148" width="128" height="56" rx="6" fill="#161b22" stroke="#21262d"/>
+  <text x="634" y="172" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#e6edf3">Android App</text>
+  <text x="634" y="189" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Flutter Client</text>
+</svg>
