@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./neofetch.svg" alt="Nishan Roy — neofetch" width="100%"/>
+<img src="./profile/brand/banner.svg" alt="Nishan Roy: AI systems, distributed backends, RAG & evals, open source" width="100%"/>
 
 # 👋 Hey, I'm **Nishan Roy**
 
@@ -87,8 +87,6 @@ Deterministic evals over vibes, fast retrieval under real hardware constraints, 
 <div align="center">
   <img width="96%" alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=nishanroy561&hide_border=false&background=0D1117&border=21262D&ring=56B6C2&fire=98C379&currStreakLabel=56B6C2&sideLabels=ABB2BF&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3"/>
 </div>
-
-<sub>The ASCII neofetch card at the top is refreshed automatically every 6 hours by <a href="./.github/workflows/neofetch.yml">a GitHub Action</a> and committed to this repo.</sub>
 
 ## <a name="-notizz-ai"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Notizz AI
 

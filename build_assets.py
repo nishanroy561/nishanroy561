@@ -24,6 +24,76 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace"
 
 
+def write_banner_svg() -> None:
+    out = ROOT / "profile" / "brand" / "banner.svg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    w, h = 900, 200
+    pills = [
+        ("AI & Agents", C["cyan"]),
+        ("RAG & Evals", C["green"]),
+        ("Backends", C["yellow"]),
+        ("Full-Stack", C["blue"]),
+    ]
+    pill_elems = []
+    px = 60
+    for label, dot_color in pills:
+        pw = int(len(label) * 6.5 + 28)
+        pill_elems.append(
+            f'  <rect x="{px}" y="142" width="{pw}" height="24" rx="5" '
+            f'fill="{C["surface"]}" stroke="{C["border"]}"/>\n'
+            f'  <circle cx="{px + 12}" cy="154" r="3" fill="{dot_color}"/>\n'
+            f'  <text x="{px + 21}" y="157.5" font-family="{MONO}" '
+            f'font-size="10.5" fill="{C["subtle"]}">{html.escape(label)}</text>'
+        )
+        px += pw + 10
+    pills_block = "\n".join(pill_elems)
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10"/>
+    </clipPath>
+    <linearGradient id="top-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{C["cyan"]}"/>
+      <stop offset="100%" stop-color="{C["green"]}"/>
+    </linearGradient>
+    <linearGradient id="side-bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{C["cyan"]}"/>
+      <stop offset="100%" stop-color="{C["green"]}"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="{C["border"]}" fill-opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="{C["bg"]}" stroke="{C["border"]}"/>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="url(#dot-grid)" clip-path="url(#banner-clip)"/>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="3" fill="url(#top-accent)" clip-path="url(#banner-clip)"/>
+
+  <rect x="36" y="42" width="6" height="118" rx="3" fill="url(#side-bar)"/>
+
+  <text x="60" y="58" font-family="{MONO}" font-size="11.5" font-weight="700" fill="{C["cyan"]}" letter-spacing="1.6">NISHANROY561 // KOLKATA, IN</text>
+  <text x="60" y="102" font-family="{SANS}" font-size="38" font-weight="800" fill="{C["text"]}">Nishan Roy</text>
+  <text x="60" y="128" font-family="{SANS}" font-size="14" fill="{C["muted"]}">AI Systems · Distributed Backends · Deterministic Evals · Open Source</text>
+{pills_block}
+
+  <rect x="676" y="42" width="188" height="118" rx="8" fill="{C["surface"]}" stroke="{C["border"]}"/>
+  <circle cx="692" cy="55" r="4" fill="{C["salmon"]}"/>
+  <circle cx="705" cy="55" r="4" fill="{C["yellow"]}"/>
+  <circle cx="718" cy="55" r="4" fill="{C["green"]}"/>
+  <text x="734" y="58.5" font-family="{MONO}" font-size="10" fill="{C["muted"]}">profile.sh</text>
+  <line x1="676" y1="68" x2="864" y2="68" stroke="{C["border"]}" stroke-width="1"/>
+
+  <text x="690" y="88" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">role:<tspan x="742" fill="{C["text"]}">AI Engineer</tspan></text>
+  <text x="690" y="107" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">focus:<tspan x="742" fill="{C["green"]}">Agents &amp; RAG</tspan></text>
+  <text x="690" y="126" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">evals:<tspan x="742" fill="{C["yellow"]}">deterministic</tspan></text>
+  <text x="690" y="145" font-family="{MONO}" font-size="10.5" fill="{C["cyan"]}">status:<tspan x="742" fill="{C["blue"]}">shipping</tspan></text>
+</svg>
+'''
+    out.write_text(svg, encoding="utf-8")
+
+
 def write_bar_svg() -> None:
     out = ROOT / "profile" / "brand" / "bar.svg"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -182,6 +252,7 @@ def write_notizz_diagram() -> None:
 
 
 def main() -> None:
+    write_banner_svg()
     write_bar_svg()
 
     tiles = [
