@@ -1,15 +1,18 @@
-<p align="center">
-  <img src="./profile/brand/header.svg" width="100%" alt="Nishan Roy — AI Engineer, Distributed Systems, Full-Stack"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://nishanroy.dev"><img src="./profile/brand/links/link-portfolio.svg" width="24%" alt="Portfolio — nishanroy.dev"/></a>
-  <a href="https://linkedin.com/in/nishanroy"><img src="./profile/brand/links/link-linkedin.svg" width="24%" alt="LinkedIn — in/nishanroy"/></a>
-  <a href="https://huggingface.co/nishanroy561"><img src="./profile/brand/links/link-huggingface.svg" width="24%" alt="Hugging Face — @nishanroy561"/></a>
-  <a href="mailto:nishanroy561@gmail.com"><img src="./profile/brand/links/link-email.svg" width="24%" alt="Email — nishanroy561@gmail.com"/></a>
-</p>
+# Nishan Roy
 
-<img src="./profile/brand/h-01-badges.svg" width="100%" alt="01 Open Source & Recognition"/>
+**AI Engineer · Distributed Systems · Full-Stack Developer**
+
+Building deterministic AI systems, production backends, and real-time retrieval pipelines that ship.
+
+[Portfolio](https://nishanroy.dev) · [LinkedIn](https://linkedin.com/in/nishanroy) · [Hugging Face](https://huggingface.co/nishanroy561) · [Email](mailto:nishanroy561@gmail.com)
+
+</div>
+
+---
+
+## Open Source & Recognition
 
 <p align="center">
   <a href="https://github.com/nishanroy561/Anvil"><img src="./profile/badges/ecwoc27-project-admin.gif" alt="ECWoC'27 Project Admin — Nishan Roy" height="290"/></a>
@@ -21,83 +24,82 @@
   <sub>Project Admin for <a href="https://github.com/nishanroy561/Anvil"><b>Anvil</b></a> at <b>ECWoC'27</b> · Contributor at <b>Social Winter of Code (SWoC Season 7)</b></sub>
 </p>
 
-<img src="./profile/brand/h-02-capabilities.svg" width="100%" alt="02 What I Build"/>
+---
 
-<p align="center">
-  <img src="./profile/brand/capabilities.svg" width="100%" alt="Capabilities: Agentic AI & Evals, Retrieval & NLP, Production Backends, Full-Stack & Mobile"/>
-</p>
+## About & What I Build
 
 Currently an **AI Engineer Intern at FschoolAI** working on prompt caching, LLM evaluation pipelines, and inference optimization; previously **SWE Intern at Deep Duo Foundation** (*Best Intern*) and B.Tech ECE `'27` at **Narula Institute of Technology**, Kolkata. I care about deterministic evals over vibes, fast retrieval under real hardware constraints, clean API boundaries, and shipping software people actually use.
 
-<img src="./profile/brand/h-03-flagship.svg" width="100%" alt="03 Flagship Systems"/>
+| Domain | What I Build | Core Tools |
+| :--- | :--- | :--- |
+| **Agentic AI & Evals** | Bounded tool harnesses, Pydantic contracts, CI-gated LLM regression suites, prompt caching | `Python`, `LangGraph`, `LangChain`, `Pydantic` |
+| **Retrieval & NLP** | Hybrid BM25 + HNSW vector search, MinHash+LSH clustering, fine-tuned classifiers | `DistilBERT`, `HNSW`, `BM25`, `NumPy`, `TensorFlow` |
+| **Production Backends & Voice** | High-throughput APIs, async pipelines, multilingual outbound telephony agents | `FastAPI`, `Express`, `Django REST`, `Twilio SIP`, `LiveKit` |
+| **Full-Stack & Mobile** | Production web apps, visual node-based DAG editors, cross-platform Android clients | `Next.js`, `React`, `TypeScript`, `ReactFlow`, `Flutter` |
 
-<a href="https://notizzai.ddfrl.com"><img src="./profile/brand/showcase-notizz.svg" width="100%" alt="Notizz AI — Flagship cross-platform AI news aggregator"/></a>
+---
 
-<p align="center">
-  <img src="./profile/diagrams/notizz-architecture.svg" width="100%" alt="Notizz AI architecture: news feeds flow into FastAPI NLP pipeline (MinHash+LSH, DistilBERT, TextRank+HNSW), Express API, and Web/Flutter clients"/>
-</p>
+## Flagship Work
 
-<p align="center">
-  <a href="https://notizzai.ddfrl.com"><b>Live App</b></a>
-</p>
+### Notizz AI — [Live App](https://notizzai.ddfrl.com)
 
-<a href="https://github.com/nishanroy561/QEVRITH"><img src="./profile/brand/showcase-qevrith.svg" width="100%" alt="QEVRITH — Bounded 4-tool Python coding-agent harness"/></a>
+Cross-platform AI news aggregator (Web & Android) running on a dual **Express + FastAPI** backend. Ingests live news feeds, clusters near-duplicate stories, scores sentiment and media bias, and verifies factual claims in real time.
 
-<p align="center">
-  <a href="https://github.com/nishanroy561/QEVRITH"><b>Repository</b></a>
-</p>
+```mermaid
+flowchart LR
+  A["News Feeds & Scrapers"] --> B["MinHash + LSH Clustering"]
+  B --> C["DistilBERT Bias & Sentiment"]
+  C --> D["TextRank + HNSW Fact-Check"]
+  D --> E["Express API & Data Layer"]
+  E --> F["Web Platform"]
+  E --> G["Flutter Android"]
+```
 
-<a href="https://github.com/nishanroy561/Anvil"><img src="./profile/brand/showcase-anvil.svg" width="100%" alt="Anvil — Self-hosted LLM observability and CI-gated evaluation platform"/></a>
+### QEVRITH — [Repository](https://github.com/nishanroy561/QEVRITH)
 
-<p align="center">
-  <a href="https://anvil-hazel.vercel.app"><b>Live App</b></a> · <a href="https://github.com/nishanroy561/Anvil"><b>Repository</b></a> · <sub>ECWoC'27 Project Admin</sub>
-</p>
+Bounded 4-tool Python coding-agent harness built with strict Pydantic contracts, workspace guardrails, deterministic Tier-0 eval suites, an interactive CLI, and Ollama/Docker support.
 
-<img src="./profile/brand/h-04-projects.svg" width="100%" alt="04 Selected Projects"/>
+### Anvil — [Live App](https://anvil-hazel.vercel.app) · [Repository](https://github.com/nishanroy561/Anvil) · `ECWoC'27`
 
-<div align="center">
-  <a href="https://github.com/nishanroy561/ShipIntern"><img src="./profile/brand/tiles/tile-shipintern.svg" width="49%" alt="ShipIntern — AI internship search serving 250+ users"/></a>
-  <a href="https://github.com/nishanroy561/ElevateBox-Assignment-Outpero"><img src="./profile/brand/tiles/tile-priya-voice-ai.svg" width="49%" alt="Priya Voice AI — Multilingual Twilio SIP & LiveKit voice agent"/></a>
-</div>
+Self-hosted LLM observability and evaluation platform that traces AI requests, turns user complaints into structured test datasets, and gates CI pull requests based on quality scores.
 
-<div align="center">
-  <a href="https://github.com/nishanroy561/vectorshift-pipeline-builder"><img src="./profile/brand/tiles/tile-vectorshift-dag.svg" width="49%" alt="VectorShift DAG — Visual node-based RAG workflow editor"/></a>
-  <a href="https://github.com/nishanroy561/Data-AI-Challenge"><img src="./profile/brand/tiles/tile-redrob-ranker.svg" width="49%" alt="Redrob Ranker — 100k profile offline CPU ranker"/></a>
-</div>
+---
+
+## Selected Projects
+
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **ShipIntern** | Real-time AI internship search serving 250+ users; parses plain English into BM25-ranked, deduplicated listings | `Next.js`, `TypeScript`, `Gemini`, `BM25` | [Repo](https://github.com/nishanroy561/ShipIntern) · [Live](https://ship-intern.vercel.app) |
+| **Priya Voice AI** | Outbound multilingual telephony agent handling Hindi, Telugu, and English calls with intent tracking & WhatsApp follow-ups | `LiveKit`, `Twilio SIP`, `Python` | [Repo](https://github.com/nishanroy561/ElevateBox-Assignment-Outpero) |
+| **VectorShift DAG** | Visual node-based AI workflow editor connecting knowledge bases, LLMs, and branches into executable RAG pipelines | `ReactFlow`, `FastAPI`, `RAG` | [Repo](https://github.com/nishanroy561/vectorshift-pipeline-builder) · [Live](https://vectorshift-pipeline-builder-inky.vercel.app) |
+| **Redrob Ranker** | Adversarial-resistant candidate ranker scoring 100,000 profiles offline on CPU with vectorized NumPy scoring | `Python`, `NumPy`, `NLP` | [Repo](https://github.com/nishanroy561/Data-AI-Challenge) |
 
 <details>
 <summary><b>More shipped repositories (10)</b> — Full-stack apps, ML/vision/audio, and embedded hardware</summary>
 <br/>
 
-- **[SupportIQ](https://github.com/nishanroy561/SupportIQ)** — Containerized support ticket platform (Django REST, React 19, PostgreSQL, Gemini) with auto-triage and analytics.
+- **[SupportIQ](https://github.com/nishanroy561/SupportIQ)** — Containerized support ticket platform (`Django REST`, `React 19`, `PostgreSQL`, `Gemini`) with auto-triage and analytics.
 - **[DropoutDash](https://github.com/nishanroy561/DropDash-test-version)** ([live](https://drop-dash-test-version.vercel.app)) — AI-powered student dropout prediction and mentoring system with role-based dashboards.
-- **[CareerForge](https://github.com/nishanroy561/CareerForge)** — Automated job & internship aggregator (FastAPI, MongoDB, React) with deduplication and filtering.
-- **[WebWhiz.AI](https://github.com/nishanroy561/WebWhiz.AI-Your-AI-Powered-Web-Assistant)** — Real-time web Q&A assistant using LangChain, Ollama, Bright Data MCP, and Streamlit.
+- **[CareerForge](https://github.com/nishanroy561/CareerForge)** — Automated job & internship aggregator (`FastAPI`, `MongoDB`, `React`) with deduplication and filtering.
+- **[WebWhiz.AI](https://github.com/nishanroy561/WebWhiz.AI-Your-AI-Powered-Web-Assistant)** — Real-time web Q&A assistant using `LangChain`, `Ollama`, `Bright Data MCP`, and `Streamlit`.
 - **[Video Genre Classifier](https://github.com/nishanroy561/Video_Genre_Classifier)** — Deep-learning video genre classification pipeline with frame extraction, CLI, and FastAPI server.
 - **[Audio Classifier](https://github.com/nishanroy561/Audio_Classifier)** — MFCC feature extraction and deep-learning audio genre classifier shipped as CLI and FastAPI service.
-- **[Real-Time Emotion Detector](https://github.com/nishanroy561/Real-Time-Emotion-Detector)** — Real-time computer-vision facial emotion recognition pipeline in Python and OpenCV.
+- **[Real-Time Emotion Detector](https://github.com/nishanroy561/Real-Time-Emotion-Detector)** — Real-time computer-vision facial emotion recognition pipeline in `Python` and `OpenCV`.
 - **[MITRA Legal Assistant](https://github.com/nishanroy561/MITRA-legal-assistant)** — Legal assistance web platform for navigating legal information and workflows.
 - **[Firefighting Bot](https://github.com/nishanroy561/Firefighting-Bot)** — Autonomous Arduino robot with 3 IR flame sensors, dual H-bridge drive, and servo water pump.
-- **[Hand-Gesture & Sound-Controlled LED System](https://github.com/nishanroy561/Hand-Gesture-and-Sound-Control-LED-System)** — Embedded C++ controller combining gesture and acoustic input for real-time LED actuation.
+- **[Hand-Gesture & Sound-Controlled LED System](https://github.com/nishanroy561/Hand-Gesture-and-Sound-Control-LED-System)** — Embedded `C++` controller combining gesture and acoustic input for real-time LED actuation.
 
 </details>
 
-<img src="./profile/brand/h-05-stack.svg" width="100%" alt="05 Engineering Stack"/>
+---
 
-<p align="center">
-  <img src="./profile/brand/stack.svg" width="100%" alt="Engineering Stack: Languages, Backend & Voice, AI/Agents/ML, Frontend & Mobile, Data & Infra"/>
-</p>
+## Tech Stack
 
-<img src="./profile/brand/h-06-telemetry.svg" width="100%" alt="06 GitHub Telemetry"/>
-
-<div align="center">
-  <img width="49%" alt="nishanroy561's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nishanroy561&show_icons=true&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=56b6c2&icon_color=56b6c2&text_color=c9d1d9"/>
-  <img width="49%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishanroy561&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=56b6c2&text_color=c9d1d9"/>
-</div>
-
-<div align="center">
-  <img width="98%" alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=nishanroy561&hide_border=false&background=0D1117&border=30363D&ring=56B6C2&fire=56B6C2&currStreakLabel=56B6C2&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC"/>
-</div>
+- **Languages:** `Python` · `TypeScript` · `JavaScript` · `Dart` · `C++`
+- **Backend & Voice:** `FastAPI` · `Express` · `Node.js` · `Django REST` · `Twilio SIP` · `LiveKit`
+- **AI, Agents & ML:** `LangChain` · `LangGraph` · `TensorFlow` · `DistilBERT` · `RAG` · `BM25` · `HNSW` · `MinHash+LSH` · `OpenCV`
+- **Frontend & Mobile:** `Next.js` · `React` · `Tailwind CSS` · `ReactFlow` · `Flutter`
+- **Data & Infra:** `PostgreSQL` · `MongoDB` · `Redis` · `Docker` · `AWS` · `GitHub Actions` · `n8n`
 
 ---
 
