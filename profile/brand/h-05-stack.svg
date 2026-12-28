@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="38" viewBox="0 0 900 38">
+  <text x="0" y="25" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12" font-weight="700" fill="#56b6c2">05</text>
+  <text x="28" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#f0f6fc">ENGINEERING STACK</text>
+  <line x1="210" y1="21" x2="900" y2="21" stroke="#30363d" stroke-width="1"/>
+</svg>

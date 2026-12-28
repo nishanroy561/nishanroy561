@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="136" viewBox="0 0 900 136">
+  <rect x="0.5" y="0.5" width="899" height="135" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <rect x="20" y="20" width="3" height="18" rx="1" fill="#56b6c2"/>
+  <text x="32" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">Notizz AI</text>
+  <text x="880" y="33" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="11" letter-spacing="0.8" fill="#56b6c2">FLAGSHIP · LIVE</text>
+  <text x="20" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">
+    <tspan x="20" dy="0">Cross-platform AI news aggregator on a dual Express + FastAPI backend with DistilBERT bias detection,</tspan>
+    <tspan x="20" dy="18">MinHash+LSH clustering, TextRank summaries, and HNSW fact-checking.</tspan>
+  </text>
+  <line x1="20" y1="98" x2="880" y2="98" stroke="#21262d" stroke-width="1"/>
+  <text x="20" y="118" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="11" fill="#6e7681">FastAPI · Express · DistilBERT · MinHash+LSH · HNSW · Flutter</text>
+  <text x="880" y="118" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="11" fill="#56b6c2">Inspect →</text>
+</svg>
