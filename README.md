@@ -14,7 +14,7 @@ I build AI systems, production backends, real-time RAG pipelines, and tools that
 
 **🔗 Links:** [nishanroy.dev](https://nishanroy.dev) · [LinkedIn](https://linkedin.com/in/nishanroy) · [Hugging Face](https://huggingface.co/nishanroy561) · [Email](mailto:nishanroy561@gmail.com)
 
-**Jump to:** [🧭 At a glance](#-at-a-glance) · [🛠️ Engineering stack](#-my-engineering-stack) · [📊 Stats](#-github-stats) · [⭐ Notizz AI](#-notizz-ai) · [🚀 Projects](#-projects) · [🤝 Connect](#-connect)
+**Jump to:** [🧭 At a glance](#-at-a-glance) · [🛠️ Engineering stack](#-my-engineering-stack) · [📊 Stats](#-github-stats) · [⭐ Notizz AI](#-notizz-ai) · [🚀 Projects](#-projects) · [🏅 Badges](#-open-source--badges) · [🤝 Connect](#-connect)
 
 </div>
 
@@ -144,15 +144,13 @@ Deterministic evals over vibes, fast retrieval under real hardware constraints, 
 - **[Firefighting Bot](https://github.com/nishanroy561/Firefighting-Bot)**: Autonomous Arduino-based robot using 3 infrared flame sensors, a dual H-bridge motor drive, and a servo-aimed water pump to locate and extinguish fires.
 - **[Hand-Gesture & Sound-Controlled LED System](https://github.com/nishanroy561/Hand-Gesture-and-Sound-Control-LED-System)**: Embedded C++ hardware controller combining gesture and acoustic input for real-time LED actuation.
 
-<details>
-<summary>Open-source program passes (ECWoC'27 · SWoC Season 7)</summary>
-<br/>
+## <a name="-open-source--badges"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Open Source & Badges
+
 <p align="center">
-  <img src="./profile/badges/ecwoc27-project-admin.jpg" alt="ECWoC'27 Project Admin pass — Nishan Roy" height="260"/>
+  <a href="https://github.com/nishanroy561/Anvil"><img src="./profile/badges/ecwoc27-project-admin.jpg" alt="ECWoC'27 Project Admin pass — Nishan Roy" height="300"/></a>
   &nbsp;&nbsp;
-  <img src="./profile/badges/swoc-s7-contributor.png" alt="Social Winter of Code Season 7 Contributor pass — Nishan Roy" height="260"/>
+  <img src="./profile/badges/swoc-s7-contributor.png" alt="Social Winter of Code Season 7 Contributor pass — Nishan Roy" height="300"/>
 </p>
-</details>
 
 ## <a name="-connect"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Let's Build
 
