@@ -98,13 +98,15 @@ The core tools and frameworks I use to build, evaluate, and ship AI systems and 
 ## <a name="-github-stats"></a>GitHub Stats
 
 <div align="center">
-  <img width="48%" alt="nishanroy561's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nishanroy561&show_icons=true&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=56b6c2&icon_color=98c379&text_color=c9d1d9"/>
-  <img width="48%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishanroy561&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=56b6c2&text_color=c9d1d9"/>
+  <img width="48%" alt="nishanroy561's GitHub stats" src="./profile/stats.svg"/>
+  <img width="48%" alt="Most used languages" src="./profile/top-langs.svg"/>
 </div>
 
 <div align="center">
-  <img width="96%" alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=nishanroy561&hide_border=false&background=0D1117&border=30363D&ring=56B6C2&fire=98C379&currStreakLabel=56B6C2&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC"/>
+  <img width="96%" alt="Contribution streak" src="./profile/streak.svg"/>
 </div>
+
+<sub>Generated every 6 hours by <a href="./.github/workflows/neofetch.yml">a GitHub Action</a> and committed to this repo. Nothing is fetched when you load this page, and nothing can rate limit it.</sub>
 
 ## <a name="-notizz-ai"></a>Notizz AI
 
