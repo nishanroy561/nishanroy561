@@ -28,6 +28,10 @@ AI Engineer Intern at **FschoolAI**, working on prompt caching, LLM evaluation p
 
 Software Developer Intern at **Deep Duo Foundation** (Best Intern), building multi-page SaaS applications, REST APIs, and PostgreSQL/MongoDB indexing for backend and logistics workflows.
 
+**Open source**
+
+Project Admin for **[Anvil](https://github.com/nishanroy561/Anvil)** at **ECWoC'27** (Elite Coders Winter of Code) and Contributor at **Social Winter of Code (SWoC Season 7)**.
+
 **Education**
 
 B.Tech in Electronics & Communication Engineering (ECE) at **Narula Institute of Technology**, Kolkata (`'27`).
@@ -114,7 +118,7 @@ Deterministic evals over vibes, fast retrieval under real hardware constraints, 
 ### <a name="-ai-agents--llm-systems"></a>AI, agents & LLM systems
 
 - **[QEVRITH](https://github.com/nishanroy561/QEVRITH)**: Bounded 4-tool Python coding-agent harness with strict Pydantic contracts, workspace guardrails, Tier-0 evals, interactive CLI, and Ollama/Docker support.
-- **[Anvil](https://github.com/nishanroy561/Anvil)** ([live](https://anvil-hazel.vercel.app)): Self-hosted LLM observability and evaluation platform that traces AI requests, turns user complaints into structured test datasets, and gates CI pull requests based on quality scores.
+- **[Anvil](https://github.com/nishanroy561/Anvil)** ([live](https://anvil-hazel.vercel.app)): Self-hosted LLM observability and evaluation platform that traces AI requests, turns user complaints into structured test datasets, and gates CI pull requests based on quality scores. <sub>ECWoC'27</sub>
 - **[Priya Voice AI](https://github.com/nishanroy561/ElevateBox-Assignment-Outpero)**: Outbound multilingual telephony voice agent built on Twilio SIP and LiveKit, handling live conversations in Telugu, Hindi, and English with per-turn buying-intent classification, callback scheduling, and automated WhatsApp follow-ups.
 - **[VectorShift DAG](https://github.com/nishanroy561/vectorshift-pipeline-builder)** ([live](https://vectorshift-pipeline-builder-inky.vercel.app)): Visual node-based AI workflow editor built with ReactFlow and FastAPI to connect knowledge bases, LLMs, and conditional branches into executable RAG pipelines.
 - **[Redrob Ranker](https://github.com/nishanroy561/Data-AI-Challenge)**: Adversarial-resistant candidate-ranking engine scoring 100,000 professional profiles under strict offline CPU constraints using precomputed embeddings and vectorized NumPy scoring.
@@ -139,6 +143,16 @@ Deterministic evals over vibes, fast retrieval under real hardware constraints, 
 
 - **[Firefighting Bot](https://github.com/nishanroy561/Firefighting-Bot)**: Autonomous Arduino-based robot using 3 infrared flame sensors, a dual H-bridge motor drive, and a servo-aimed water pump to locate and extinguish fires.
 - **[Hand-Gesture & Sound-Controlled LED System](https://github.com/nishanroy561/Hand-Gesture-and-Sound-Control-LED-System)**: Embedded C++ hardware controller combining gesture and acoustic input for real-time LED actuation.
+
+<details>
+<summary>Open-source program passes (ECWoC'27 · SWoC Season 7)</summary>
+<br/>
+<p align="center">
+  <img src="./profile/badges/ecwoc27-project-admin.jpg" alt="ECWoC'27 Project Admin pass — Nishan Roy" height="260"/>
+  &nbsp;&nbsp;
+  <img src="./profile/badges/swoc-s7-contributor.png" alt="Social Winter of Code Season 7 Contributor pass — Nishan Roy" height="260"/>
+</p>
+</details>
 
 ## <a name="-connect"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Let's Build
 
