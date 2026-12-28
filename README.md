@@ -147,7 +147,7 @@ Deterministic evals over vibes, fast retrieval under real hardware constraints, 
 ## <a name="-open-source--badges"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Open Source & Badges
 
 <p align="center">
-  <a href="https://github.com/nishanroy561/Anvil"><img src="./profile/badges/ecwoc27-project-admin.jpg" alt="ECWoC'27 Project Admin pass — Nishan Roy" height="300"/></a>
+  <a href="https://github.com/nishanroy561/Anvil"><img src="./profile/badges/ecwoc27-project-admin.gif" alt="ECWoC'27 Project Admin pass — Nishan Roy" height="300"/></a>
   &nbsp;&nbsp;
   <img src="./profile/badges/swoc-s7-contributor.png" alt="Social Winter of Code Season 7 Contributor pass — Nishan Roy" height="300"/>
 </p>
