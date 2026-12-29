@@ -7,11 +7,11 @@
   <rect x="0.5" y="0.5" width="459" height="179" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="24" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#56b6c2">Most Used Languages</text>
   <g clip-path="url(#lang-bar)">
-    <rect x="24.00" y="58" width="178.19" height="10" fill="#3572A5"/>
-    <rect x="202.19" y="58" width="91.99" height="10" fill="#f1e05a"/>
-    <rect x="294.18" y="58" width="85.17" height="10" fill="#e34c26"/>
-    <rect x="379.35" y="58" width="41.04" height="10" fill="#3178c6"/>
-    <rect x="420.39" y="58" width="11.65" height="10" fill="#663399"/>
+    <rect x="24.00" y="58" width="178.16" height="10" fill="#3572A5"/>
+    <rect x="202.16" y="58" width="92.06" height="10" fill="#f1e05a"/>
+    <rect x="294.21" y="58" width="85.15" height="10" fill="#e34c26"/>
+    <rect x="379.37" y="58" width="41.03" height="10" fill="#3178c6"/>
+    <rect x="420.40" y="58" width="11.64" height="10" fill="#663399"/>
     <rect x="432.04" y="58" width="3.96" height="10" fill="#f34b7d"/>
   </g>
   <circle cx="29" cy="92" r="4.5" fill="#3572A5"/>
