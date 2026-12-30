@@ -3,11 +3,11 @@
   <text x="24" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#56b6c2">Nishan Roy's GitHub Stats</text>
   <line x1="24" y1="46" x2="436" y2="46" stroke="#21262d" stroke-width="1"/>
   <text x="24" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Total Commits</text>
-  <text x="436" y="68" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">2,374</text>
+  <text x="436" y="68" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">2,378</text>
   <text x="24" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Owned Repositories</text>
   <text x="436" y="92" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">32</text>
   <text x="24" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Total Stars</text>
-  <text x="436" y="116" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">6</text>
+  <text x="436" y="116" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">8</text>
   <text x="24" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Pull Requests</text>
   <text x="436" y="140" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">21</text>
   <text x="24" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#c9d1d9">Followers</text>
